@@ -37,6 +37,6 @@ This project demonstrates clean API design, database modeling, and use of Django
    ```bash
    python manage.py runserver
 7. **Access the API**
-   Open your browser or Postman and visit:
+   Open your Postman and visit:
    ```bash
    http://127.0.0.1:8000/
